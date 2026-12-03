@@ -1,0 +1,19 @@
+{
+  "name": "舒尔特练习室",
+  "short_name": "舒尔特练习",
+  "description": "练习多种舒尔特方格变体。这是练习工具，不是医疗方案。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3eee4",
+  "theme_color": "#f3eee4",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
